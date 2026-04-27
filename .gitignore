@@ -3,3 +3,8 @@ dist
 .vscode
 .DS_Store
 *.log
+*.tsbuildinfo
+.tmp-*
+CLAUDE.md
+vite.config.js
+vite.config.d.ts
